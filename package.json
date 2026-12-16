@@ -1,6 +1,6 @@
 {
   "name": "internet-speed-monitor-ng",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "description": "Desktop internet speed monitor powered by Ookla Speedtest CLI, built with Electron and Angular",
   "main": "dist-electron-app/src-electron-app/main.js",
   "private": true,
@@ -136,12 +136,19 @@
   },
   "overrides": {
     "glob@13": "14.0.6",
-    "minimatch@9": "11.0.9",
-    "minimatch@10": "11.0.9",
+    "minimatch@9": "11.0.13",
+    "minimatch@10": "11.0.13",
+    "semver@7": "7.8.6",
+    "beasties@0.4": "0.5.7",
+    "@electron/asar@3": "4.3.4",
+    "temp@0.9.4": {
+      "rimraf": "2.6.3-native.1"
+    },
     "serialize-javascript": ">=7.0.5",
-    "tar": ">=7.5.13"
+    "tar": "^8.1.9"
   },
   "devDependencies": {
+    "rimraf": "file:scripts/temp-cleanup",
     "@angular/cli": "^21.2.0",
     "@angular/compiler-cli": "^21.2.26",
     "@types/better-sqlite3": "^7.6.12",
