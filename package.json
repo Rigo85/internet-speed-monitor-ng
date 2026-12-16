@@ -7,7 +7,7 @@
   "author": "Rigoberto L. Salgado Reyes",
   "license": "AGPL-3.0",
   "engines": {
-    "node": ">=24.0.0"
+    "node": ">=24.15.0"
   },
   "scripts": {
     "ng": "ng",
@@ -139,6 +139,7 @@
     "minimatch@9": "11.0.13",
     "minimatch@10": "11.0.13",
     "semver@7": "7.8.6",
+    "node-gyp@12": "13.2.0",
     "beasties@0.4": "0.5.7",
     "@electron/asar@3": "4.3.4",
     "temp@0.9.4": {

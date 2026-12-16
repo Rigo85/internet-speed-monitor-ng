@@ -35,7 +35,7 @@ Construida con [Electron](https://www.electronjs.org/) y [Angular](https://angul
 
 | Dependencia | Versión |
 |---|---|
-| Node.js | ≥ 24 |
+| Node.js | ≥ 24.15 |
 | npm | ≥ 10 |
 
 ### Dependencias de build en Linux
